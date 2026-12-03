@@ -10,6 +10,7 @@
 202.81.4.198:443 *.vpn.sdwancloud.net vpn.sdwancloud.net
 202.81.4.200:443 *.vpn.sdwancloud.net vpn.sdwancloud.net
 202.81.4.201:443 *.vpn.sdwancloud.net vpn.sdwancloud.net
+202.81.4.202:443 portal.wtac.org.au
 202.81.4.203:443 ncentral.healthypc.com.au www.ncentral.healthypc.com.au
 202.81.4.228:443 wdms.cloud www.wdms.cloud
 202.81.4.231:443 *.vpn.sdwancloud.net vpn.sdwancloud.net
@@ -18,8 +19,6 @@
 202.81.4.235:443 *.vpn.sdwancloud.net vpn.sdwancloud.net
 202.81.5.52:443 neocloud.neohost.com.au
 202.81.5.54:443 mail.neocorp.com.au
-202.81.5.115:443 traccar.premierillawarra.com.au
-202.81.5.116:443 traccar.premierillawarra.com.au
 202.81.5.136:443 remote.vassallo.com.au www.remote.vassallo.com.au
 202.81.6.73:443 mail.wslc.com.au www.mail.wslc.com.au
 202.81.6.74:443 mail2.wslc.com.au
@@ -33,7 +32,6 @@
 202.81.7.148:443 *.vpn.sdwancloud.net vpn.sdwancloud.net
 202.81.7.150:443 *.vpn.sdwancloud.net vpn.sdwancloud.net
 202.81.7.151:443 *.vpn.sdwancloud.net vpn.sdwancloud.net
-202.81.7.154:443 images.mobilexray.com.au www.images.mobilexray.com.au
 202.81.10.108:443 *.vpj-demo.site vpj-demo.site
 202.81.10.188:443 eguchiku.chatan.jp jaagaruku.chatan.jp kamiseiku.chatan.jp kitamaeku.chatan.jp kitatamaku.chatan.jp kodomokai.chatan.jp kuwaeku.chatan.jp mihamaku.chatan.jp miyagiku.chatan.jp sunabeku.chatan.jp toubaruku.chatan.jp uzibaruku.chatan.jp
 202.81.34.2:443 app.inikomps.biz.id estiko.biz.id inikomps.biz.id inikomps.com portal.inikomps.biz.id
@@ -117,12 +115,9 @@
 202.81.139.22:443 202.81.139.22
 202.81.148.11:443 202.81.148.11
 202.81.150.28:443 202.81.150.28
-202.81.150.62:443 202.81.150.62
 202.81.152.12:443 202.81.152.12
 202.81.155.10:443 202.81.155.10
 202.81.155.12:443 202.81.155.12
-202.81.155.16:443 202.81.155.16
-202.81.155.22:443 202.81.155.22
 202.81.155.32:443 202.81.155.32
 202.81.155.33:443 202.81.155.33
 202.81.155.38:443 202.81.155.38
@@ -157,6 +152,7 @@
 202.81.230.10:443 sphk03.appacc.xyz
 202.81.230.12:443 caelus.srss.shop
 202.81.230.13:443 www.737613004.xyz
+202.81.230.14:443 www.apple.com.cn www.apple.com images.apple.com
 202.81.230.15:443 *.bitserve.cloud bitserve.cloud
 202.81.230.16:443 a.media.51ssr.club
 202.81.230.17:443 *.bitserve.cloud bitserve.cloud
@@ -170,19 +166,34 @@
 202.81.230.90:443 status.0288996.xyz
 202.81.230.93:443 status.blob.productions turn-hk.blob.productions
 202.81.230.95:443 blog.809088.xyz
-202.81.230.102:443 *.intel.com intel.com
+202.81.230.107:443 hk.hkrocket.eu.org
 202.81.230.119:443 *.4uo.cn 4uo.cn
+202.81.230.120:443 wwwqa.microsoft.com www.microsoft.com staticview.microsoft.com i.s-microsoft.com microsoft.com c.s-microsoft.com privacy.microsoft.com
+202.81.230.126:443 netfront-hk.55117711.xyz
+202.81.230.132:443 programme.tvb.com
+202.81.230.153:443 www.cloudflare.com beta.www.cloudflare.com *.beta.www.cloudflare.com
+202.81.230.179:443 images.apple.com
+202.81.230.180:443 wwwqa.microsoft.com www.microsoft.com staticview.microsoft.com i.s-microsoft.com microsoft.com c.s-microsoft.com privacy.microsoft.com
+202.81.230.182:443 animehf.usgams.com
+202.81.230.190:443 wwwqa.microsoft.com www.microsoft.com staticview.microsoft.com i.s-microsoft.com microsoft.com c.s-microsoft.com privacy.microsoft.com
+202.81.230.200:443 www.cloudflare.com beta.www.cloudflare.com *.beta.www.cloudflare.com
 202.81.230.209:443 portal.smartdatainstitute.com
+202.81.230.212:443 hk2.240314.xyz
+202.81.230.234:443 *.adobeaemcloud.com
 202.81.230.238:443 lento.3cx.hk
 202.81.231.2:443 *.netfront.net
 202.81.231.5:443 *.netfront.net
 202.81.231.39:443 *.hosting.netfront.net hosting.netfront.net
+202.81.231.192:443 *.tjdhu.57899001.xyz
 202.81.231.195:443 nox.srss.shop
 202.81.231.199:443 *.tongyifan.me tongyifan.me
 202.81.231.208:443 *.dev.tedx.net *.frp.tedx.net *.frp.wugui.org *.frp.yigu.org *.icp.tedx.net *.server.tedx.net *.server.yigu.org *.tedx.net *.tp.tedx.net *.wugui.org *.xyxb.com *.yigu.org tedx.net wugui.org xyxb.com
 202.81.231.233:443 v2hkg.51ssr.club
+202.81.232.23:443 wwwqa.microsoft.com www.microsoft.com staticview.microsoft.com i.s-microsoft.com microsoft.com c.s-microsoft.com privacy.microsoft.com
 202.81.232.26:443 *.q9tech.com q9tech.com
 202.81.232.27:443 *.q9tech.com q9tech.com
+202.81.232.29:443 v3.901231.xyz
+202.81.232.53:443 www.cloudflare.com beta.www.cloudflare.com *.beta.www.cloudflare.com
 202.81.232.55:443 concepttree.org nh.430079.xyz overleaf.concepttree.org
 202.81.232.195:443 stickman.top
 202.81.232.201:443 assets.adobedtm.com cdn1.adoberesources.net assets.adoberesources.net magento-recs-sdk.adobe.net cdn1-staging.adoberesources.net assets-staging.adoberesources.net commerce.adobedtm.com
@@ -201,14 +212,13 @@
 202.81.235.69:443 *.coz.moe
 202.81.235.70:443 *.coz.moe
 202.81.235.203:443 hk2.regeneonline.com
-202.81.235.211:443 boota.luois.ninja
+202.81.235.211:443 wwwqa.microsoft.com www.microsoft.com staticview.microsoft.com i.s-microsoft.com microsoft.com c.s-microsoft.com privacy.microsoft.com
 202.81.237.55:443 v2hkd.51ssr.club
 202.81.237.86:443 *.bitserve.cloud bitserve.cloud
-202.81.237.112:443 data.chaostu.cc
 202.81.237.115:443 *.bitserve.online bitserve.online
 202.81.237.117:443 *.bitserve.online bitserve.online
 202.81.237.119:443 *.bitserve.online bitserve.online
-202.81.237.154:443 amd.com account.amd.com connect-sit.amd.com connect.amd.com creators.radeon.com download.amd.com drivers.amd.com explore.amd.com gaming.radeon.com gpuopen.com instinct.radeon.com mars.amd.com pro.radeon.com products.amd.com radeon.com search.amd.com shop-ca-en.amd.com shop-eu-de.amd.com shop-eu-en.amd.com shop-eu-fr.amd.com shop-us-en.amd.com shop.amd.com support-sit.amd.com support.amd.com verification.amd.com www.amd.com www.gpuopen.com www.radeon.com
+202.81.237.154:443 dhk.234345.xyz
 202.81.237.201:443 c.media.51ssr.club
 202.81.237.202:443 hkf.mobox.xyz
 202.81.237.213:443 hkn.4broaf.net
