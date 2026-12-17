@@ -57,7 +57,6 @@
 202.81.107.173:443 *.ppmainecoonghj.com
 202.81.111.139:443 *.ggblueshark.com
 202.81.111.140:443 *.ggblueshark.com
-202.81.113.82:443 shushu.data.jingle.cn
 202.81.113.139:443 ss-receiver.data.garenanow.com
 202.81.113.140:443 ss-receiver.data.garenanow.com
 202.81.113.143:443 shushu.data.jingle.cn
@@ -105,20 +104,23 @@
 202.81.123.106:443 version.common.redflamenco.com
 202.81.123.134:443 *.advance.freefiremobile.com
 202.81.133.20:443 202.81.133.20
+202.81.136.12:443 202.81.136.12
 202.81.139.11:443 202.81.139.11
 202.81.139.18:443 202.81.139.18
 202.81.139.22:443 202.81.139.22
 202.81.148.11:443 202.81.148.11
 202.81.150.28:443 202.81.150.28
+202.81.150.62:443 202.81.150.62
 202.81.152.12:443 202.81.152.12
 202.81.155.10:443 202.81.155.10
 202.81.155.12:443 202.81.155.12
+202.81.155.16:443 202.81.155.16
 202.81.155.22:443 202.81.155.22
 202.81.155.32:443 202.81.155.32
 202.81.155.33:443 202.81.155.33
+202.81.155.38:443 202.81.155.38
 202.81.155.47:443 202.81.155.47
 202.81.155.76:443 202.81.155.76
-202.81.155.82:443 202.81.155.82
 202.81.155.83:443 202.81.155.83
 202.81.155.91:443 202.81.155.91
 202.81.155.96:443 202.81.155.96
@@ -129,7 +131,6 @@
 202.81.155.115:443 202.81.155.115
 202.81.155.124:443 202.81.155.124
 202.81.155.126:443 202.81.155.126
-202.81.155.127:443 202.81.155.127
 202.81.155.128:443 202.81.155.128
 202.81.155.129:443 202.81.155.129
 202.81.155.131:443 202.81.155.131
@@ -152,7 +153,6 @@
 202.81.230.16:443 a.media.51ssr.club
 202.81.230.17:443 *.bitserve.cloud bitserve.cloud
 202.81.230.20:443 v2hke.51ssr.club
-202.81.230.25:443 smh988.com www.smh988.com
 202.81.230.32:443 *.bitserve.cloud bitserve.cloud
 202.81.230.48:443 nft140.vps.shilli.site
 202.81.230.70:443 admin.buytimehk.com api.buytimehk.com app.buytimehk.com buytimehk.com www.buytimehk.com
@@ -165,13 +165,13 @@
 202.81.230.119:443 *.4uo.cn 4uo.cn
 202.81.230.120:443 wwwqa.microsoft.com www.microsoft.com staticview.microsoft.com i.s-microsoft.com microsoft.com c.s-microsoft.com privacy.microsoft.com
 202.81.230.126:443 netfront-hk.55117711.xyz
-202.81.230.132:443 www.cloudflare.com beta.www.cloudflare.com *.beta.www.cloudflare.com
-202.81.230.153:443 www.cloudflare.com beta.www.cloudflare.com *.beta.www.cloudflare.com
+202.81.230.132:443 www.cloudflare.com old.www.cloudflare.com *.old.www.cloudflare.com
+202.81.230.153:443 www.cloudflare.com old.www.cloudflare.com *.old.www.cloudflare.com
 202.81.230.179:443 images.apple.com
 202.81.230.180:443 wwwqa.microsoft.com www.microsoft.com staticview.microsoft.com i.s-microsoft.com microsoft.com c.s-microsoft.com privacy.microsoft.com
 202.81.230.182:443 animehf.usgams.com
 202.81.230.190:443 wwwqa.microsoft.com www.microsoft.com staticview.microsoft.com i.s-microsoft.com microsoft.com c.s-microsoft.com privacy.microsoft.com
-202.81.230.200:443 www.cloudflare.com beta.www.cloudflare.com *.beta.www.cloudflare.com
+202.81.230.200:443 www.cloudflare.com old.www.cloudflare.com *.old.www.cloudflare.com
 202.81.230.209:443 portal.smartdatainstitute.com
 202.81.230.212:443 hk2.240314.xyz
 202.81.230.220:443 catchall-server-default.station190.com
@@ -189,7 +189,7 @@
 202.81.232.26:443 *.q9tech.com q9tech.com
 202.81.232.27:443 *.q9tech.com q9tech.com
 202.81.232.29:443 v3.901231.xyz
-202.81.232.53:443 www.cloudflare.com beta.www.cloudflare.com *.beta.www.cloudflare.com
+202.81.232.53:443 www.cloudflare.com old.www.cloudflare.com *.old.www.cloudflare.com
 202.81.232.55:443 concepttree.org nh.430079.xyz overleaf.concepttree.org
 202.81.232.195:443 stickman.top
 202.81.232.201:443 assets.adobedtm.com cdn1.adoberesources.net assets.adoberesources.net magento-recs-sdk.adobe.net cdn1-staging.adoberesources.net assets-staging.adoberesources.net commerce.adobedtm.com
@@ -227,13 +227,13 @@
 202.81.238.10:443 com.hk.com
 202.81.238.22:443 www.hk.com
 202.81.239.241:443 hkdata.io
-202.81.239.242:443 inas.online www.inas.online
 202.81.244.244:443 enterpriseenrollment.frenzymind.com mail.frenzymind.com mdm.frenzymind.com mdmgateway.frenzymind.com mx.frenzymind.com sentry.frenzymind.com vsp.frenzymind.com
 202.81.244.245:443 enterpriseenrollment.frenzymind.com mail.frenzymind.com mdm.frenzymind.com mdmgateway.frenzymind.com mx.frenzymind.com sentry.frenzymind.com vsp.frenzymind.com
 202.81.244.246:443 enterpriseenrollment.frenzymind.com mail.frenzymind.com mdm.frenzymind.com mdmgateway.frenzymind.com mx.frenzymind.com sentry.frenzymind.com vsp.frenzymind.com
 202.81.246.121:443 ogcioconnector.edps.com.hk
 202.81.250.14:443 demo2.hkgisportal.com www.demo2.hkgisportal.com
 202.81.250.28:443 trust.hkarcgis.hk
+202.81.250.29:443 gisacademy.hk www.gisacademy.hk
 202.81.250.35:443 glc.esrichina.hk www.glc.esrichina.hk
 202.81.250.44:443 support.esrichina.hk www.support.esrichina.hk
 202.81.250.50:443 *.esapps.hk esapps.hk
